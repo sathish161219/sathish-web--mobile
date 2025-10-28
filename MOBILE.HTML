@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KRISH Mobile Accessories & Buy/Sell</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="brand">
+      <div class="logo">KRISH</div>
+      <div class="tag">Mobile Accessories • Buy & Sell Second-hand Mobiles</div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="sell.html">Sell / Buy</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>KRISH Mobile Accessories</h1>
+        <p>Quality accessories — chargers, cases, screen protectors — and an easy second-hand mobile buy & sell service.</p>
+        <a class="btn" href="products.html">Shop Accessories</a>
+        <a class="btn ghost" href="sell.html">Sell Your Phone</a>
+      </div>
+      <div class="hero-image" aria-hidden="true">
+        <!-- decorative device illustration -->
+      </div>
+    </div>
+  </section>
+
+  <section class="features container">
+    <div class="card">
+      <h3>Buy Accessories</h3>
+      <p>Fast shipping, warranty on selected items.</p>
+    </div>
+    <div class="card">
+      <h3>Sell Your Mobile</h3>
+      <p>Instant quote, pick-up option, secure payment.</p>
+    </div>
+    <div class="card">
+      <h3>Trade-In Offers</h3>
+      <p>Get extra value when you trade in with us.</p>
+    </div>
+  </section>
+
+  <section id="how" class="container section-inline">
+    <h2>How It Works — Sell a Phone</h2>
+    <ol>
+      <li>Fill the Sell form with phone details & photos.</li>
+      <li>We evaluate and give a quick quote.</li>
+      <li>Accept the offer — get pickup or drop-off & instant payment.</li>
+    </ol>
+  </section>
+
+  <section id="contact" class="container contact">
+    <h2>Contact Us</h2>
+    <p>Phone: +971 50 907 7400 • Email: info@krishtechmart.com</p>
+    <p>Address: Dubai, UAE</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>© 2025 KRISH Mobile Accessories</div>
+    <div>Follow: <a href="#">WhatsApp</a> • <a href="#">Instagram</a></div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products — KRISH Mobile Accessories</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="brand"><div class="logo">KRISH</div><div class="tag">Accessories & Buy/Sell</div></div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="sell.html">Sell / Buy</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Accessories Catalog</h1>
+  <div id="productsGrid" class="grid"></div>
+
+  <section class="cart-panel" aria-live="polite">
+    <h2>Cart</h2>
+    <div id="cartItems"></div>
+    <div class="cart-total">Total: ₹<span id="cartTotal">0.00</span></div>
+    <button class="btn" id="checkoutBtn">Checkout (Demo)</button>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Phone: +971 50 907 7400 • Email: info@krishtechmart.com</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>© 2025 KRISH Mobile Accessories</div>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sell Your Phone — KRISH</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="brand"><div class="logo">KRISH</div><div class="tag">Accessories & Buy/Sell</div></div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="sell.html">Sell / Buy</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Sell Your Mobile</h1>
+  <form id="sellForm" class="sell-form">
+    <label>Full Name<input type="text" name="name" required></label>
+    <label>Phone / WhatsApp<input type="tel" name="phone" required></label>
+    <label>Email (optional)<input type="email" name="email"></label>
+    <label>Brand & Model<input type="text" name="model" required></label>
+    <label>Condition
+      <select name="condition">
+        <option>Like New</option><option>Good</option><option>Fair</option><option>Poor</option>
+      </select>
+    </label>
+    <label>Asking Price (₹ / AED)<input type="number" name="price"></label>
+    <label>Photos (paste URLs for demo)<input type="text" name="photos" placeholder="comma separated image URLs"></label>
+    <button class="btn" type="submit">Submit for Quote</button>
+  </form>
+
+  <div id="sellResult" class="card" style="display:none;"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">© 2025 KRISH Mobile Accessories</div>
+</footer>
+
+<script>
+document.getElementById('sellForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  const data = Object.fromEntries(fd.entries());
+  // For demo, save to localStorage and show confirmation
+  const submissions = JSON.parse(localStorage.getItem('krish_sells')||'[]');
+  data.date = new Date().toISOString();
+  submissions.push(data);
+  localStorage.setItem('krish_sells', JSON.stringify(submissions));
+  document.getElementById('sellResult').style.display='block';
+  document.getElementById('sellResult').innerHTML = '<h3>Thanks — Submission Received</h3><p>We will contact you with a quote within 24 hours.</p>';
+  e.target.reset();
+});
+</script>
+</body>
+</html>
+
+/* footer */
+.site-footer{background:#fff;border-top:1px solid #e6eef9;padding:18px;margin-top:36px;text-align:center;color:#6b7d94}
+
+/* responsive */
+@media(max-width:900px){
+  .hero-inner{flex-direction:column}
+  .sell-form{grid-template-columns:1fr}
+  .features{flex-direction:column}
+}
+
